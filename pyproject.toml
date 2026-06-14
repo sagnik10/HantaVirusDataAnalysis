@@ -1,0 +1,15 @@
+[project]
+name = "hantavirus-data-analysis"
+version = "1.0.0"
+description = "Global hantavirus registry analysis with charts, summary tables, and a PDF report."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas>=2.2",
+    "numpy>=1.26",
+    "matplotlib>=3.8",
+    "reportlab>=4.2",
+]
+
+[tool.ruff]
+line-length = 120
